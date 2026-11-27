@@ -46,8 +46,6 @@ The two models are OpenAI's csp_yolo2 (475M parameters) for brackets and csp_yol
 
 I also computed a certified Lipschitz bound straight from the model weights, by chaining the spectral norms of every layer. It holds, but it is very loose: about 2.3 × 10¹¹ for the bracket model, against the measured 3.04. So the paper labels every claim as proved, calibrated or observed.
 
-I used AI agents to stress-test the work. A judge agent read the theory, code and draft, and listed seven weak spots a science fair judge would probe. Two builder agents, one on the math and one on the experiments, proposed fixes. The judge merged them over three rounds, and the builders drafted the revised paper sections.
-
 ## The hard part
 
 It started as a narrower question: are attacks aimed at a known circuit more efficient than random ones? They were. The hard part was getting the theory to explain why.

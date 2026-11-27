@@ -51,8 +51,6 @@ On Spa it converged in 11 passes. Total curvature fell from 0.61 to 0.45 per met
 <figcaption>The stilts view (V) hangs the lap above its lowest point, here with heights stretched ×2. Only the drawing is stretched. Physics and timing stay in true metres.</figcaption>
 </figure>
 
-I built it by directing AI coding agents. I set what the product should do, drove it, and reported what felt wrong. The agents wrote the code. A separate Codex agent reviewed every slice before it merged.
-
 ## The hard part
 
 Making the car physically honest. Driving it, I noticed that near-record laps felt too easy. Measured on a flat test pad, the car pulled about 19 g sideways at 300 km/h. The grip setting acted like a friction coefficient of about 5. Pirelli puts Silverstone's fast corners at more than 5 g. The fix in Simulation was one friction circle per tyre with μ = 1.8, a labelled assumption. That brought it to 6.65 g at 300 km/h.

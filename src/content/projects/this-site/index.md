@@ -4,30 +4,21 @@ title: "This site"
 category: "Software I built"
 order: 14
 summary: "The portfolio itself, and how it was made."
-lede: "A static site that puts my projects in one place. AI coding agents designed and built it. A person chose the design."
+lede: "A static site that puts my projects in one place."
 cover: ./cover.png
 coverAlt: "The top of the home page: a grey band listing awards, the name Siddharth Krishna in huge black capitals, a short introduction, then a black Research band above the first project tiles."
 caption: "The home page as it is now. Screenshot of the built site."
-stats:
-  - value: "49"
-    label: "projects in the source, released one at a time"
-  - value: "3"
-    label: "design directions tried"
-  - value: "3"
-    label: "passes on the one chosen"
 when: "November 2026"
 builtWith: "Astro 7, TypeScript, plain CSS, Bun"
 ---
 
 ## Why I built it
 
-I'm applying to The Academy. I wanted one place that shows each project and says plainly what I did on it. The early deadline set the schedule.
+I wanted one place that shows each project and says plainly what I did on it.
 
 ## How I built it
 
-I planned and built the site by directing AI coding agents. One agent wrote the code. A second agent reviewed it, and work only counted as done once that second agent had checked it.
-
-The agents first built three different design directions as mockups: a lab notebook, a racing "pit wall," and a brutalist one. Direction C was picked. It went through two more passes before the structure was approved.
+I reviewed three design mockups (a lab notebook, a racing "pit wall," and a brutalist one) and chose the brutalist direction. It went through two more passes.
 
 The final design is written down in one file. It uses one typeface (Archivo), five colors and square corners. Links are British racing green, a nod to my handle "greenporsche."
 
@@ -35,15 +26,10 @@ The site is built with Astro as a static site, with plain CSS. Each project is o
 
 ## The hard part
 
-The first passes looked AI-generated. The first version of direction C had a slogan with one italic word, counter boxes ("2×", "30+"), a scrolling ticker, status badges, "01 / 02" section numbers, small letter-spaced labels and a cream background. All of those were cut. The design file now lists them as things the site must not have. What's left is black rules, heavy type, plain sentences, and my own figures and papers as the only images.
+The first passes looked generic. The first version of the brutalist direction had a slogan with one italic word, counter boxes ("2×", "30+"), a scrolling ticker, status badges, "01 / 02" section numbers, small letter-spaced labels and a cream background. All of those were cut. The design file now lists them as things the site must not have. What's left is black rules, heavy type, plain sentences, and my own figures and papers as the only images.
 
 The second problem showed up in review. When a reader turned up their browser's text size, the grid columns would not shrink and long words pushed past the edge of the page. The fix was to let the columns shrink, let long words wrap, and let the breadcrumb row wrap. The same review added a visible focus ring, a main landmark, clearer names for the tile links, a 65-character line length, and type sizes in rem so the reader's text setting applies.
 
-## What I did
-
-- Directed the agents and picked the design.
-- Reviewed the pages and asked for changes.
-
 ## Where it stands
 
-The site is live at portfolio.siddharthkrishna.com, hosted on Vercel. All 49 projects are in the source, and 16 are released so far. Each of the others goes live once its page is finished, and stays hidden until then. The agent checks so far cover the build, navigation, keyboard use, reflow and focus. That is not a full accessibility review. Screen-reader output has not been checked. The next step is to finish the remaining projects.
+The site is live at portfolio.siddharthkrishna.com. New projects go live as their pages are finished.

@@ -19,7 +19,7 @@ links:
 
 ## What you can do with it
 
-- **Find where to start.** Each subject (mathematics, computer science or artificial intelligence) is a set of learning routes, read left to right. A course's preparation is shown before you take it.
+- **Find where to start.** Each subject is a set of learning routes, read left to right. A course's preparation is shown before you take it.
 - **Check what a course needs.** Every prerequisite says where it comes from: the Stanford catalogue, a course website or a department page.
 - **Learn for free.** 📺 marks courses with free recorded lectures, and 🌐 marks a public course site or materials.
 - **See when it runs and who teaches it.** Recorded terms and teachers are shown, this year and in past years, where available. They come from Explore Courses, Stanford's catalogue.
@@ -37,6 +37,6 @@ The map itself is a static site built with Vite, React and React Flow. Vercel re
 
 ## Where it stands
 
-The Stanford course map is live. The larger goal, stated in the README, is a personal teaching assistant that helps you understand course content, work through misconceptions and apply what you learn. That part is still being built.
+It's live at bemyta.com. The goal is a personal teaching assistant that helps you understand course content, work through misconceptions and apply what you learn. The course map is its first part.
 
 BeMyTA is an independent project, not affiliated with or endorsed by the schools whose courses it covers.

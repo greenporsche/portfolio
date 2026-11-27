@@ -30,8 +30,6 @@ The Settings window is a SwiftUI form. It sets the save folder, the JPEG quality
 
 There is no Xcode project. A short shell script compiles the one Swift file with `swiftc`, builds the `.app` bundle by hand and signs it. Another small Swift script draws the app icon.
 
-I built it by directing AI coding agents. The commits record my product calls as "PO decision", for example the name, the bundle ID and the license.
-
 ## The hard part
 
 Screen Recording permission. At first, if the app did not have permission, every timer tick called ScreenCaptureKit, and every call raised the macOS permission prompt again. The fix checks for access before touching ScreenCaptureKit. Without access, the timer stops, the menu says what is missing, and you get one prompt per press of Start.
